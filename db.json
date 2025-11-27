@@ -1,0 +1,25 @@
+{
+  "cities": [
+    {
+      "name": "Berlin",
+      "region": "Ostdeutschland",
+      "position": "Ost",
+      "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b",
+      "text": "Berlin ist die Hauptstadt von Deutschland. Die Stadt ist sehr groß und international. Viele Menschen aus vielen Ländern wohnen in Berlin. Berlin hat viele Parks, viele Museen und alte Gebäude. Die Stadt ist modern und lebendig. In Berlin kannst du das Brandenburger Tor sehen, am Alexanderplatz spazieren, in Parks sitzen, Kaffee trinken und viele Museen besuchen."
+    },
+    {
+      "name": "Hamburg",
+      "region": "Norddeutschland",
+      "position": "Nord",
+      "image": "https://images.unsplash.com/photo-1509395176047-4a66953fd231",
+      "text": "Hamburg ist eine große Stadt im Norden. Die Stadt hat einen sehr großen Hafen und viel Wasser. Es gibt viele Brücken und schöne Straßen. Hamburg ist ruhig und sauber. In Hamburg kannst du den Hafen besuchen, mit einem Boot fahren, die Elbphilharmonie sehen und am Wasser spazieren."
+    },
+    {
+      "name": "München",
+      "region": "Süddeutschland",
+      "position": "Süd",
+      "image": "https://images.unsplash.com/photo-1504274066651-8d31a536b11a",
+      "text": "München ist eine bekannte und schöne Stadt im Süden von Deutschland. Die Stadt ist sauber, sicher und modern. München ist sehr berühmt für das Oktoberfest. In München kannst du im Biergarten sitzen, am Marienplatz Fotos machen, im Englischen Garten spazieren und viele Museen besuchen."
+    }
+  ]
+}
